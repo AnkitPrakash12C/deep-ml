@@ -1,0 +1,18 @@
+{
+  "generated_at": "2027-01-01T18:25:13.157Z",
+  "items": {
+    "intuition:average-growth": {
+      "kind": "intuition",
+      "id": "average-growth",
+      "title": "Average growth",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-growth",
+      "path": "intuition/average-growth-average-growth",
+      "first_solved_at": "2027-01-01T18:25:08.901Z",
+      "last_pushed_at": "2027-01-01T18:25:08.901Z",
+      "language": "python",
+      "lines": 7
+    }
+  }
+}
